@@ -1,8 +1,6 @@
-# Core Reference
-***
+### Core Reference
 * new  
-# Component Reference
-***
+### Component Reference
 * sprite
 * position
 * timer
