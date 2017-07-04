@@ -5,4 +5,12 @@ Note: Chain is still under development and, as such, the basic structure is stil
 Chain is an Entity Component System game development library and engine. It is programmed entirely in Lua, leveraging the powerful Love2D framework. To use Chain, `require` it at the top of your main lua file, and all functionality is available through the returned table.
 ```Lua
 local chain = require("chain")
+```  
+_Currently you must also_
+```Lua
+local env = require('env')
+local world = require('world')
 ```
+This will not be necessary after the next update.
+### Usage
+Once Chain has been required, it's all up to the **entity** scripts to build the meat-and-potatoes of a game.
