@@ -16,7 +16,7 @@
 * Position
 * SFX
 * Sprite
-* Timer
+* [Timer](https://github.com/thebenign/chain/wiki/Timer)
 * Velocity
 
 ### Helper Module Reference
