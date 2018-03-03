@@ -17,7 +17,7 @@
 * SFX
 * Sprite
 * [Timer](https://github.com/thebenign/chain/wiki/Timer)
-* Velocity
+* [Velocity](https://github.com/thebenign/chain/wiki/Velocity)
 
 ### Helper Module Reference
 * A-Star
