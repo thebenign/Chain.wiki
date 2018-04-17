@@ -14,7 +14,7 @@ Once you define the _call_ function for an input type, it is called for that eve
 Example:  
 ```Lua
 control:on("up", function()
-    hero.position:setRelative(true)
+    hero.position:relative(true)
     hero.position:set(0, -1)
   end
 )
