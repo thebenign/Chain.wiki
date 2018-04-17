@@ -20,7 +20,7 @@ control:on("up", function()
 )
 ```
 
-## Methods  
+## Component Methods  
 ```Lua
 on(key, call)
 ```
