@@ -9,7 +9,7 @@
 ### Component Reference
 * AI
 * Collider
-* Control
+* [Control](https://github.com/thebenign/chain/wiki/Control)
 * GUI
 * Map
 * Particle
