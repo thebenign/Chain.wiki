@@ -1,0 +1,44 @@
+# The Entity  
+An entity is simply a generic container which holds components and has a unique ID. With no components, an entity does nothing and essentially does not exist. The working idea is to completely separate the entity from the engine code.  
+
+ To give the entity a position in space, it acquires the `position` component.  
+ To make the entity visible, it acquires the `sprite` component.  
+
+Simply by acquiring those two components, the entity will immediately become visible in the world.  
+Almost everything your game needs will be an entity!
+
+## The Entity Script
+Each entity is a `.lua` file.  
+These files should be located in the directory `/include/entity/`  where `/` is the root directory of your project.  
+When the engine starts, it will load each file in this directory as an entity in the game.  
+The engine will name the loaded entities by the same name as the file itself.  
+> i.e. ball.lua will be known as `ball` to the engine.  
+
+The code is checked for errors, but is not run until you, or some other script, calls the `entity.new(name)` function.
+
+---
+### Creating an entity
+All entities must register to Chain at the top of the file and return at the bottom.  
+Registering the entity gives it all the variables, functions, and methods to use Chain.  
+Let's make a new entity file named `ball.lua`
+```Lua
+-- ball.lua contents
+local ball = chain.register()
+
+return ball
+```
+At the top of the file, we define a local variable and register it with Chain. Components of the entity will be accessed through this variable.  
+At the end of the file, we must return the variable to the engine.  
+This simple script is now technically an entity. However it doesn't do anything at all, so the engine ignores it.  
+To make our entity more interesting, it needs to acquire components.  
+
+### Acquiring components
+To do this, we use the `has` method. We will be acquiring 2 components for this entity: `position` and `sprite`.  
+```Lua
+-- ball.lua contents
+local ball = chain.register()
+
+ball:has("position", "Sprite")
+
+return ball
+```
