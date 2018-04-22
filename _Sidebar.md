@@ -1,7 +1,8 @@
 ### Getting Started
+* Wiki Home
 * Chain
 * [Entities](https://github.com/thebenign/chain/wiki/Entities)
-* Components
+* [Components](https://github.com/thebenign/chain/wiki/Components)
 
 ### Core Reference
 * New
