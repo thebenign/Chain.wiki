@@ -1,6 +1,6 @@
 ### Getting Started
 * Chain
-* Entities
+* [Entities](https://github.com/thebenign/chain/wiki/Entities)
 * Components
 
 ### Core Reference
