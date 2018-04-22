@@ -42,3 +42,21 @@ ball:has("position", "Sprite")
 
 return ball
 ```
+The `has` method accepts components as arguments in a comma separated list. The entity now has a position and a sprite.  
+Now they need to be set up with the component's system before they behave as expected.
+
+### Setting up components
+Most components will need to be initialized in some way before they do anything. Some components are set up with some reasonable defaults just to get things going.  
+At this point, it would be a good idea to review the component reference section of the wiki so you are comfortable with the components you need and how they work.  
+Let's initialize these two components.
+```Lua
+-- ball.lua contents
+local ball = chain.register()
+
+ball:has("position", "Sprite")
+
+ball.position:set(300, 150)  -- Set the position of the ball in the world
+ball.sprite:set("ball", 1)  -- Set the sprite to the "ball" image, set the depth index to 1)
+
+return ball
+```
