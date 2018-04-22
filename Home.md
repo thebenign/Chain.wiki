@@ -1,6 +1,7 @@
 # Welcome to the Chain wiki!  
-Documentation for the Chain API is found here. The wiki is a work in progress and may be incomplete at this time.  
-Note: Chain is still under development and, as such, the basic structure is still evolving. Some support "scaffolding" still exists in places. These kinds of commands will be marked as such, and may eventually be removed entirely.
+Documentation for the Chain API is found here. The wiki is a work in progress and incomplete.  
+
+_Note: Chain is still under development and, as such, the basic structure is still evolving. Some support "scaffolding" still exists in places. These kinds of commands will be marked as such, and may eventually be removed entirely._
 ## Introduction  
 Chain is an Entity Component System game development library and engine. It is programmed entirely in Lua, leveraging the powerful Love2D framework. Chain is designed for rapid game development with these goals:
 * Provide a game engine that works "Out of the box"
