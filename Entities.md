@@ -60,3 +60,6 @@ ball.sprite:set("ball", 1)  -- Set the sprite to the "ball" image, set the depth
 
 return ball
 ```
+This entity is now ready to be in the game. Run your project and marvel at your AAA title!  
+_It should look something like this_
+![What a beaut](https://github.com/thebenign/chain/blob/master/tutorial/Untitled_Game_01.png)
