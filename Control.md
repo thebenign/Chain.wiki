@@ -1,3 +1,4 @@
+> Note: The method system for _control_ is going to change in the next update. This component will be deprecated.
 # Control Component
 The _control_ component allows an entity to access keyboard input, and gives functions to script what the buttons do. Naturally, this is how you control a game entity with the keyboard.
 Keys can be defined one at a time, or in sets if multiple keys have the same function.
