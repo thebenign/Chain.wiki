@@ -1,3 +1,4 @@
+![](https://github.com/thebenign/chain/blob/master/data/icons/banner-glow.png)
 # Welcome to the Chain wiki!  
 Documentation for the Chain API is found here. The wiki is a work in progress and incomplete.  
 
