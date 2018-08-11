@@ -1,6 +1,6 @@
 ### Getting Started
 * [Wiki Home](https://github.com/thebenign/chain/wiki)
-* Chain
+* [Chain](https://github.com/thebenign/chain/wiki/Chain)
 * [Entities](https://github.com/thebenign/chain/wiki/Entities)
 * [Components](https://github.com/thebenign/chain/wiki/Components)
 
