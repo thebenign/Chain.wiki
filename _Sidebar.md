@@ -4,6 +4,9 @@
 * [Chain](https://github.com/thebenign/chain/wiki/Chain)
 * [Entities](https://github.com/thebenign/chain/wiki/Entities)
 * [Components](https://github.com/thebenign/chain/wiki/Components)
+* Geometries
+* Data Types
+* Helpers
 
 ### Core
 * New
