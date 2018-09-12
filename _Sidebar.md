@@ -1,10 +1,11 @@
+## Reference Index
 ### Getting Started
 * [Wiki Home](https://github.com/thebenign/chain/wiki)
 * [Chain](https://github.com/thebenign/chain/wiki/Chain)
 * [Entities](https://github.com/thebenign/chain/wiki/Entities)
 * [Components](https://github.com/thebenign/chain/wiki/Components)
 
-### Core Reference
+### Core
 * New
 * Camera
 * Image
@@ -16,7 +17,7 @@ _Under the Hood_
 * Compositor
 * Run
 
-### Component Reference
+### Components
 * AI
 * Collider
 * [Control](https://github.com/thebenign/chain/wiki/Control)
@@ -42,7 +43,7 @@ _Under the Hood_
 * circle
 * point
 
-### Helper Module Reference
+### Helper Modules
 * A-Star
 * dpairs
 * hsl2rgb
