@@ -14,11 +14,18 @@ When the engine starts, it will load each file in this directory as an entity in
 The engine will name the loaded entities by the same name as the file itself.  
 > i.e. ball.lua will be known as `ball` to the engine.  
 
-The code is checked for errors, but is not run until you, or some other script, calls the `entity.new(name)` function.
+The code is checked for errors and pre-loaded into the engine, but is not run until you, or some other script, calls the `chain.new(name)` function.
 
 ---
 ### Creating an entity
 All entities must register to Chain at the top of the file and return at the bottom.  
+> Technical note: When Chain loads files from the `entity` folder, a new special sandbox environment is created.
+> It may seem like `chain` is a global table but in actuality it is local to the scope of the function environment
+> defined within your entity file. Your entity knows about the user-facing functions of Chain as if they are all
+> available within scope. The custom function environment is then given a metatable of the global lua table,
+> restoring standard Lua and Love operation. Due to this structure, if you somehow override the metatable of
+> your entity's fenv, that entity will lose access to the global table. You've been warned.  
+
 Registering the entity gives it all the variables, functions, and methods to use Chain.  
 Let's make a new entity file named `ball.lua`
 ```Lua
@@ -27,7 +34,7 @@ local ball = chain.register()
 
 return ball
 ```
-At the top of the file, we define a local variable and register it with Chain. Components of the entity will be accessed through this variable.  
+At the top of the file, we define a local variable and register it with Chain. You may use any valid name here. Components of the entity will be accessed through this variable, so make it something short but descriptive.  
 At the end of the file, we must return the variable to the engine.  
 This simple script is now technically an entity. However it doesn't do anything at all, so the engine ignores it.  
 To make our entity more interesting, it needs to acquire components.  
