@@ -34,3 +34,10 @@ set(x, y)
 get()
 ```
 > Returns the x and y position of the entity, returned as two values.
+
+## Table Values  
+|variable|description
+|---|---
+|x| x position
+|y| y position
+|a| angle in radians
